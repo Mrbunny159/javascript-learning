@@ -1,0 +1,1 @@
+console.log("hi so this is day one of learning to code in javascript")
